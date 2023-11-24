@@ -12,4 +12,6 @@ However, you can start quickly from a demo configuration and move from there.
 ```
 docker run -d -p8999:8999 -v `pwd`:/app/moskito-control/moskito-control-configuration anotheria/moskito-control:latest
 ```
+* Open http://localhost:8999 in your browser.
+
 You can also try anotheria/moskito-control:nightly for current dev version.
