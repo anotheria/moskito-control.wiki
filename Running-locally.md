@@ -6,6 +6,6 @@ You can build moskito-control/ui module and place it under ROOT.war in any servl
 ** create moskito-control-configuration in the HOME_DIR of your tomcat.
 ** put moskitocontrol.json and other configs you need in this directory (i.e. slack or psql configs).
 ** edit file ```conf/catalina.properties``` and add moskitocontrol.json to the classloader, i.e.
-´´´
+```
 common.loader="${catalina.base}/lib","${catalina.base}/lib/*.jar","${catalina.home}/lib","${catalina.home}/lib/*.jar","${catalina.home}/moskito-control-configuration"
-´´´
+```
