@@ -1,4 +1,4 @@
-h1. Running locally 
+# Running locally 
 
 You can build moskito-control/ui module and place it under ROOT.war in any servlet container of your choice. However, when you build moskito-control from develop or master, it won't contain a config. You will need to add your own:
 * Easy way: copy moskitocontrol.json to ui/src/main/resources before building or
